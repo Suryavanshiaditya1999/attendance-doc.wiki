@@ -60,5 +60,10 @@ Liquibase is used for schema management
 - Cache Hit: If the data is found in Redis, it is returned immediately, reducing the need for a database query.
 - Cache Miss: If the data is not found in Redis, the application proceeds to query the PostgreSQL database.
 
+## Step-by-Step Installation of Applications for API
 
+### Build Dependency
+
+#### Postgres 
+apt install postgresql
 
