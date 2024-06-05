@@ -106,6 +106,19 @@ source ~/.bashrc
 sudo apt install -y python3.11
 ```
 
+### Step2: Application Build
+
+- Clone the repo
+- Change configuration inside config.yaml
+- Change properties inside liquibase.properties
+- Create username and password inside postgres
+
+``` 
+sudo -i -u postgres
+psql
+CREATE USER postgres WITH PASSWORD 'password';
+``` 
+
 
 
 ## Contact information
@@ -124,16 +137,5 @@ sudo apt install -y python3.11
 | https://redis.io/docs/latest/operate/oss_and_stack/install/install-redis/install-redis-on-linux/   | For installing Redis   | 
 
 
-### Step2: Build/Artifact Generation
 
-- Clone the repo
-- Change configuration inside config.yaml
-- Change properties inside liquibase.properties
-- Create username and password inside postgres
-
-``` 
-sudo -i -u postgres
-psql
-CREATE USER postgres WITH PASSWORD 'password';
-``` 
 
