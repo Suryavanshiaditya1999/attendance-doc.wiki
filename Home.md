@@ -106,7 +106,7 @@ source ~/.bashrc
 sudo apt install -y python3.11
 ```
 
-### Step2: Application Build
+### Step2: Application Configuration Changes
 
 - Clone the repo
 - Change configuration inside config.yaml
@@ -119,6 +119,42 @@ psql
 CREATE USER postgres WITH PASSWORD 'password';
 ``` 
 
+### Step2: Application Build
+
+For building the application, we can use make command with our [Makefile](https://github.com/OT-MICROSERVICES/attendance-api/blob/main/Makefile). But as first and foremost step, we need to install all the dependencies and packages using poetry. We can simple use make command for it.
+
+``` 
+make build 
+```
+
+Now we need to run migrations to create database, schema etc .
+
+``` 
+make run-migrations
+```
+
+Once the database and table is initialized, we can run the application by:
+
+```
+gunicorn app:app --log-config log.conf -b 0.0.0.0:8080
+```
+
+To check wether the api is working or not we can use below command , replace localhost with your ip address if you are running the api on cloud
+```
+ http://localhost:8080/apidocs
+```
+
+## Endpoints Information
+
+| Endpoint | Method | Description |
+|----------|--------|-------------|
+| /metrics | GET | Application healthcheck and performance metrics are available on this endpoint |
+| /apidocs | GET | Swagger endpoint for the application API documentation and their data models |
+| /api/v1/attendance/create | POST | Data creation endpoint which accepts certain JSON body to add attendance information in database |
+| /api/v1/attendance/search | GET | Endpoint for searching data information using the params in the URL | 
+| /api/v1/attendance/search/all | GET | Endpoint for searching all information across the system |
+| /api/v1/attendance/health | GET | Endpoint for providing shallow healthcheck information about application health and readiness | 
+| /api/v1/attendance/health/detail | GET | Endpoint for providing detailed health check about dependencies as well like - PostgresSQL and Redis | 
 
 
 ## Contact information
