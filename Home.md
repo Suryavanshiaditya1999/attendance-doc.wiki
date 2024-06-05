@@ -61,9 +61,9 @@ Liquibase is used for schema management
 - Cache Hit: If the data is found in Redis, it is returned immediately, reducing the need for a database query.
 - Cache Miss: If the data is not found in Redis, the application proceeds to query the PostgreSQL database.
 
-## Step-by-Step Installation of Applications for API
+## Step-by-step installation of [application]
 
-### Build Dependency
+### Step1: Installation of software Dependencies
 
 #### Install Postgres 
 
@@ -122,3 +122,18 @@ sudo apt install -y python3.11
 | https://www.liquibase.com/download  |  For Installing Liquibase | 
 | https://www.postgresql.org/download/linux/ubuntu/  | Postgress Istallation  | 
 | https://redis.io/docs/latest/operate/oss_and_stack/install/install-redis/install-redis-on-linux/   | For installing Redis   | 
+
+
+### Step2: Build/Artifact Generation
+
+- Clone the repo
+- Change configuration inside config.yaml
+- Change properties inside liquibase.properties
+- Create username and password inside postgres
+
+``` 
+sudo -i -u postgres
+psql
+CREATE USER postgres WITH PASSWORD 'password';
+``` 
+
