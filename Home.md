@@ -9,4 +9,20 @@ Attendance api is responsible for attendance related transaction in OT microserv
 
 ## Pre-requisites
 
-- A system with atleast 8gb of ram , sufficient storage
+- Postgres
+- Redis
+- Poetry
+- Liquibase
+
+Poetry will be used as package manager to install specific versions module on dependencies to run the attendance API.
+
+Liquibase is used for schema management
+
+## System Requirement 
+
+| Requirement | Description |
+|-------------|-------------|
+| Operating system | Linux , or Windows |
+| Hardware | Atleast 8gb of ram is preferable for smooth workflow |
+| python | python version should be 3.11 |
+
