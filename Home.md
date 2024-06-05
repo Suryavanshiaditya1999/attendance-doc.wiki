@@ -36,6 +36,7 @@ Liquibase is used for schema management
 | Poetry   | 1.83| Required for Python modules                          |
 | Liquibase               | 4.28     | Install from Official Documentation only                            |
 | Postgres | 16.3 | Required for creating database with which api will interact |
+| Liquibase | 4.28 | for Schema Management |
 
 
 ### Other Dependency
@@ -72,9 +73,34 @@ apt install postgresql
 
 #### Install Redis 
 
-``` curl -fsSL https://packages.redis.io/gpg | sudo gpg --dearmor -o /usr/share/keyrings/redis-archive-keyring.gpg
+``` 
+curl -fsSL https://packages.redis.io/gpg | sudo gpg --dearmor -o /usr/share/keyrings/redis-archive-keyring.gpg
 
 echo "deb [signed-by=/usr/share/keyrings/redis-archive-keyring.gpg] https://packages.redis.io/deb $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/redis.list
 
 sudo apt-get update
 sudo apt-get install redis 
+```
+
+#### Poetry
+
+```
+curl -sSL https://install.python-poetry.org | python3 -
+export PATH="$HOME/.local/bin:$PATH"
+source ~/.bashrc
+```
+
+#### Liquibase
+
+```
+wget https://github.com/liquibase/liquibase/releases/download/v4.28.0/liquibase-4.28.0.tar.gz
+tar -xvzf liquibase-4.28.0.tar.gz
+sudo mv liquibase-4.28.0 /usr/local/bin/liquibase
+source ~/.bashrc
+```
+
+
+
+
+
+
