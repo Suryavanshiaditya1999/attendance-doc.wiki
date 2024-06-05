@@ -108,4 +108,17 @@ sudo apt install -y python3.11
 
 
 
+## Contact information
 
+| Name | Email address | 
+|--------|------------|
+| Aditya Suryavanshi   | suryavanshiaditya099@gmail.com   | 
+
+
+## References
+
+| Links | Descriptions | 
+|--------|------------|
+| https://www.liquibase.com/download  |  For Downloading Liquibase | 
+| https://www.postgresql.org/download/linux/ubuntu/  | Postgress Istallation  | 
+| https://redis.io/docs/latest/operate/oss_and_stack/install/install-redis/install-redis-on-linux/   | Redis   | 
