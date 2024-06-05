@@ -151,11 +151,19 @@ To check wether the api is working or not we can use below command , replace loc
 
 ## Monitoring
 
-Api monitoring is crucial to analyze whether the api is working correctly or not , to see if there are any performace issue , functionality issue etc  . By collecting data from different sources like server logs , network traffic , and user feedback we can pinpoint patterns that indicate faulty system
+Api monitoring is crucial to analyze whether the api is working correctly or not , we can monitor logs that are generating , we can see what is the throughput of our api , we can detect and prevent unauthorized person trying to access our website .
 
-- Postman: Postman offers monitoring features where you can schedule API calls and get notifications on failures.
-- 
+#### Tools to Monitor API's
 
+- CloudWatch : If we are using Api Gateway service of aws , which can manage and create api's , we can fetch the logs that are generating from it and store it into cloudwatch.
+-
+
+
+## High Availability
+
+We can deploy our api on multiple servers and then use load balancer for distributing traffic among different servers so that there won't one one single point of failure , means that if one instance will fail our whole Api will go down .
+
+We can acheive this by attaching load balancer with multiple servers running Api , and then these Api are storing data into one database only , this database can be AWS managed database or database that you have set up on some server . 
 
 ## Troubleshooting
 
