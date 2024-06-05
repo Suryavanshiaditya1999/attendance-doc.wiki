@@ -197,7 +197,7 @@ source <your_environment_name>/bin/activate
 
 | Name | Email address | 
 |--------|------------|
-| Aditya Suryavanshi   | suryavanshiaditya099@gmail.com   | 
+| Aditya Suryavanshi   | aditya.suryavanshi.snaatak@mygurukulam.co   | 
 
 
 ## References
