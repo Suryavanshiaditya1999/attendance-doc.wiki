@@ -162,7 +162,7 @@ Api monitoring is crucial to analyze whether the api is working correctly or not
 
 ## High Availability
 
-We can deploy our api on multiple servers and then use load balancer for distributing traffic among different servers so that there won't one one single point of failure , means that if one instance will fail our whole Api will go down .
+We can deploy our api on multiple servers and then use load balancer for distributing traffic among different servers so that there won't one one single point of failure , means that if one instance will fail our whole Api will not go down .
 
 We can acheive this by attaching load balancer with multiple servers running Api , and then these Api are storing data into one database only , this database can be AWS managed database or database that you have set up on some server . 
 
