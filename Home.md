@@ -119,6 +119,6 @@ sudo apt install -y python3.11
 
 | Links | Descriptions | 
 |--------|------------|
-| https://www.liquibase.com/download  |  For Downloading Liquibase | 
+| https://www.liquibase.com/download  |  For Installing Liquibase | 
 | https://www.postgresql.org/download/linux/ubuntu/  | Postgress Istallation  | 
-| https://redis.io/docs/latest/operate/oss_and_stack/install/install-redis/install-redis-on-linux/   | Redis   | 
+| https://redis.io/docs/latest/operate/oss_and_stack/install/install-redis/install-redis-on-linux/   | For installing Redis   | 
