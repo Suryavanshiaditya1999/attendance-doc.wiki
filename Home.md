@@ -65,6 +65,7 @@ Liquibase is used for schema management
 ### Build Dependency
 
 #### Install Postgres 
+
 ``` apt install postgresql 
 
 #### Install Redis 
