@@ -109,8 +109,8 @@ sudo apt install -y python3.11
 ### Step2: Application Configuration Changes
 
 - Clone the repo
-- Change configuration inside config.yaml
-- Change properties inside liquibase.properties
+- Change configuration inside config.yaml , instead of the ip mentioned , use your own server ip or if you are running on localhost , replace ip with localhost 
+- Change properties inside liquibase.properties , again replace the ip mentioned with your own server ip , or if you are running on localhost , replace ip with localhost
 - Create username and password inside postgres
 
 ``` 
