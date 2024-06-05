@@ -155,8 +155,9 @@ Api monitoring is crucial to analyze whether the api is working correctly or not
 
 #### Tools to Monitor API's
 
+- Postman : Postman is a good tool for monitoring and testing our Api , it allows us to automate tests to check the health and performance of our API's. By setting up monitors , we can regularly test that our Api are working properly or not , this helps maintain high reliability
 - CloudWatch : If we are using Api Gateway service of aws , which can manage and create api's , we can fetch the logs that are generating from it and store it into cloudwatch.
--
+- Kibana - All the logs that Api is generating which contains relevant information about its operations, requests, responses, errors, etc can be viewed using visualization tool kibana
 
 
 ## High Availability
