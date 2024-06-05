@@ -5,7 +5,7 @@
 | Aditya Suryavanshi   | 05-06-24   | version 1 | Aditya Suryavanshi         | 05-06-24       |
 
 ## Purpose
-Attendance api is responsible for attendance related transaction in OT microservice .
+Attendance api is a Rest Api which is responsible for attendance related transaction in OT microservice . 
 
 ## Pre-requisites
 
@@ -151,7 +151,7 @@ To check wether the api is working or not we can use below command , replace loc
 
 ## Monitoring
 
-Monitoring an API is crucial to ensure its availability, performance, and correct functioning. Here are several methods and tools to monitor an API effectively , some of the popular tools available in market for monitoring 
+Api monitoring is crucial to analyze whether the api is working correctly or not , to see if there are any performace issue , functionality issue etc  . By collecting data from different sources like server logs , network traffic , and user feedback we can pinpoint patterns that indicate faulty system
 
 - Postman: Postman offers monitoring features where you can schedule API calls and get notifications on failures.
 - 
