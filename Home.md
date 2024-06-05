@@ -160,9 +160,10 @@ Monitoring an API is crucial to ensure its availability, performance, and correc
 ## Troubleshooting
 
 if you don't create python environment and try to run api without it you might encounter this problem 
+
 ![image](https://github.com/Suryavanshiaditya1999/attendance-doc/assets/137984887/f543c773-e311-4336-8a07-0a51a21d15c5)
 
-### Create virtual environment in python
+#### Create virtual environment in python
 
 ```
 source <your_environment_name>/bin/activate
