@@ -119,7 +119,7 @@ psql
 CREATE USER postgres WITH PASSWORD 'password';
 ``` 
 
-### Step2: Application Build
+### Step3: Application Build
 
 For building the application, we can use make command with our [Makefile](https://github.com/OT-MICROSERVICES/attendance-api/blob/main/Makefile). But as first and foremost step, we need to install all the dependencies and packages using poetry. We can simple use make command for it.
 
@@ -127,14 +127,19 @@ For building the application, we can use make command with our [Makefile](https:
 make build 
 ```
 
-Now we need to run migrations to create database, schema etc .
+Now we need to run migrations to create database, schema etc . 
 
 ``` 
 make run-migrations
 ```
 
-Once the database and table is initialized, we can run the application by:
+Now lets create python environment and go into it 
+```
+python3 -m venv myenv
+source myenv/bin/activate
+```
 
+Now lets initialize the application by below command 
 ```
 gunicorn app:app --log-config log.conf -b 0.0.0.0:8080
 ```
