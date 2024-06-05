@@ -5,5 +5,8 @@
 | Aditya Suryavanshi   | 05-06-24   | version 1 | Aditya Suryavanshi         | 05-06-24       |
 
 ## Purpose
+Attendance api is responsible for attendance related transaction in OT microservice .
 
-This is attendance api , from OT microservice , attendance api is responsible for attendance related transaction in OT microservice .
+## Pre-requisites
+
+- A system with atleast 8gb of ram , sufficient storage
