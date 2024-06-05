@@ -33,8 +33,8 @@ Liquibase is used for schema management
 
 | Name              | Version           | Description                                                        |
 | ----------------- | ----------------- | ------------------------------------------------------------------ |
-| Poetry   | 1.83| Required for Python modules                          |
-| Liquibase               | 4.28     | Install from Official Documentation only                            |
+| Poetry   | 1.83 | Required for Python modules                          |
+| Redis | 7.0.12     | Install redis for data caching                         |
 | Postgres | 16.3 | Required for creating database with which api will interact |
 | Liquibase | 4.28 | for Schema Management |
 
