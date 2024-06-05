@@ -54,8 +54,11 @@ Liquibase is used for schema management
 
 ![image](https://github.com/Suryavanshiaditya1999/attendance-doc/assets/137984887/c1b9eeac-3adc-4b59-bf57-f39e8f7e338a)
 
+## Dataflow
 
-
+- The application first checks Redis to see if the requested data is already cached.
+- Cache Hit: If the data is found in Redis, it is returned immediately, reducing the need for a database query.
+- Cache Miss: If the data is not found in Redis, the application proceeds to query the PostgreSQL database.
 
 
 
