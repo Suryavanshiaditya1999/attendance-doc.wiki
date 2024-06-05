@@ -149,6 +149,27 @@ To check wether the api is working or not we can use below command , replace loc
  http://localhost:8080/apidocs
 ```
 
+## Monitoring
+
+Monitoring an API is crucial to ensure its availability, performance, and correct functioning. Here are several methods and tools to monitor an API effectively , some of the popular tools available in market for monitoring 
+
+- Postman: Postman offers monitoring features where you can schedule API calls and get notifications on failures.
+- 
+
+
+## Troubleshooting
+
+if you don't create python environment and try to run api without it you might encounter this problem 
+![image](https://github.com/Suryavanshiaditya1999/attendance-doc/assets/137984887/f543c773-e311-4336-8a07-0a51a21d15c5)
+
+### Create virtual environment in python
+
+```
+source <your_environment_name>/bin/activate
+```
+
+
+
 ## Endpoints Information
 
 | Endpoint | Method | Description |
