@@ -26,3 +26,17 @@ Liquibase is used for schema management
 | Hardware | Atleast 8gb of ram is preferable for smooth workflow |
 | python | python version should be 3.11 |
 
+
+## Dependencies
+
+### Build time Dependencies
+
+| Name              | Version           | Description                                                        |
+| ----------------- | ----------------- | ------------------------------------------------------------------ |
+| Poetry   | 1.83| Required for Python modules                          |
+| Liquibase               | 4.28     | Install from Official Documentation only                            |
+
+
+
+
+
